@@ -11,9 +11,10 @@ This module defines SQLAlchemy models based on the Excel schema:
 - price_usd: integer price in USD (400-2000)
 - stops: integer number of stops (0, 1, or 2)
 - fare_class: string fare class (Economy, Premium Economy, Business)
+- rating: float rating between 3.0 and 5.0
 """
 
-from sqlalchemy import Column, String, Integer, Date
+from sqlalchemy import Column, String, Integer, Date, Float
 from sqlalchemy.ext.declarative import declarative_base
 
 Base = declarative_base()
@@ -27,6 +28,7 @@ class Flights(Base):
     - String fields for IDs, codes, and text
     - Integer fields for price and stops
     - Date fields for departure and return dates
+    - Float field for airline rating
     """
     __tablename__ = 'flights'
     
@@ -39,7 +41,8 @@ class Flights(Base):
     price_usd = Column(Integer, nullable=False, comment='Price in USD (typically 400-2000)')
     stops = Column(Integer, nullable=False, comment='Number of stops (0, 1, or 2)')
     fare_class = Column(String, nullable=False, comment='Fare class (Economy, Premium Economy, Business)')
+    rating = Column(Float, nullable=False, comment='Airline rating between 3.0 and 5.0')
     
     def __repr__(self):
-        return f"<Flights(flight_id='{self.flight_id}', origin='{self.origin}', destination='{self.destination}', airline='{self.airline}', price_usd={self.price_usd})>"
+        return f"<Flights(flight_id='{self.flight_id}', origin='{self.origin}', destination='{self.destination}', airline='{self.airline}', price_usd={self.price_usd}, rating={self.rating})>"
 
