@@ -1,0 +1,201 @@
+customer_id,full_name,phone_number,email,account_number,account_type,balance,age,address,opening_date
+CUST000001,Jane Smith,959-481-5012,jane.smith@example.com,4163119785,Checking,29729.38,20,"3757 Main St, City, ST 28289",2016-04-04
+CUST000002,Jane Brown,438-717-1434,jane.brown@example.com,2801823908,CD,298740.19,69,"9295 Main St, City, ST 36062",2025-09-02
+CUST000003,John Williams,914-632-6574,john.williams@example.com,8574149614,Checking,5090.92,24,"4652 Main St, City, ST 30379",2019-12-13
+CUST000004,Emily Jones,244-947-8527,emily.jones@example.com,2625792787,Money Market,166733.91,57,"8885 Main St, City, ST 26361",2025-11-07
+CUST000005,Emily Brown,921-271-1750,emily.brown@example.com,5231494220,Savings,86781.88,42,"3833 Main St, City, ST 47930",2019-01-15
+CUST000006,Jessica Garcia,366-579-6820,jessica.garcia@example.com,3783290795,Savings,53879.85,33,"3532 Main St, City, ST 97841",2017-10-03
+CUST000007,Jessica Miller,476-855-4598,jessica.miller@example.com,6649827836,Money Market,17906.78,76,"5413 Main St, City, ST 17331",2022-04-14
+CUST000008,Emily Brown,871-711-7482,emily.brown@example.com,2137651678,Savings,74753.91,52,"7617 Main St, City, ST 28726",2018-11-14
+CUST000009,Robert Miller,570-424-3266,robert.miller@example.com,1470939445,Savings,79415.86,45,"8448 Main St, City, ST 74686",2022-08-11
+CUST000010,Jane Miller,590-810-8668,jane.miller@example.com,9639245200,Checking,34244.66,52,"8769 Main St, City, ST 42953",2024-05-05
+CUST000011,David Garcia,314-500-8123,david.garcia@example.com,8385972235,Savings,51260.49,24,"2691 Main St, City, ST 69470",2025-09-07
+CUST000012,David Brown,356-582-3646,david.brown@example.com,4944899549,Money Market,100278.11,25,"8937 Main St, City, ST 79514",2019-12-29
+CUST000013,David Brown,259-446-2290,david.brown@example.com,4504793184,Savings,13710.75,48,"1503 Main St, City, ST 73699",2022-02-01
+CUST000014,Michael Jones,740-821-7932,michael.jones@example.com,3962958940,Money Market,82803.5,60,"3570 Main St, City, ST 80686",2023-03-18
+CUST000015,Emily Davis,729-662-2982,emily.davis@example.com,5569956444,Checking,29621.28,32,"4161 Main St, City, ST 39451",2022-07-10
+CUST000016,Sarah Smith,272-924-1964,sarah.smith@example.com,4888749350,Money Market,18817.18,33,"3850 Main St, City, ST 18834",2019-01-17
+CUST000017,Jessica Brown,752-335-8744,jessica.brown@example.com,8763140509,Savings,10338.25,60,"4081 Main St, City, ST 71993",2020-10-03
+CUST000018,Emily Miller,620-678-1887,emily.miller@example.com,4700855390,Savings,19967.42,52,"1712 Main St, City, ST 17944",2020-12-14
+CUST000019,Michael Miller,387-485-8579,michael.miller@example.com,3363629219,Checking,32781.17,52,"4192 Main St, City, ST 19880",2025-04-19
+CUST000020,John Johnson,971-442-3724,john.johnson@example.com,3067418686,CD,452197.0,28,"6758 Main St, City, ST 73653",2020-03-04
+CUST000021,John Miller,471-665-5673,john.miller@example.com,3090237817,Savings,30374.07,79,"7030 Main St, City, ST 82845",2016-07-30
+CUST000022,John Garcia,258-251-8811,john.garcia@example.com,1676168421,Checking,42641.46,22,"8338 Main St, City, ST 79615",2022-08-06
+CUST000023,Jane Brown,613-322-5033,jane.brown@example.com,9760623742,Checking,21251.63,55,"9585 Main St, City, ST 87924",2022-04-06
+CUST000024,Emily Jones,409-885-6147,emily.jones@example.com,2699887270,Money Market,94158.79,77,"4010 Main St, City, ST 44814",2024-05-09
+CUST000025,Jane Smith,669-836-2638,jane.smith@example.com,2139027119,Money Market,176768.51,74,"1300 Main St, City, ST 80468",2018-08-30
+CUST000026,Emily Jones,361-648-9900,emily.jones@example.com,3271782991,Money Market,186692.43,24,"5056 Main St, City, ST 90173",2025-10-08
+CUST000027,Michael Jones,318-309-3546,michael.jones@example.com,3597724331,Money Market,44701.48,58,"4562 Main St, City, ST 46930",2025-06-27
+CUST000028,David Davis,457-252-2512,david.davis@example.com,1189351213,Money Market,155368.25,58,"7039 Main St, City, ST 46265",2018-11-10
+CUST000029,Michael Davis,764-922-8007,michael.davis@example.com,1480494664,Savings,55013.44,71,"9289 Main St, City, ST 11267",2020-01-24
+CUST000030,Michael Miller,330-242-6050,michael.miller@example.com,9155819200,Savings,68524.6,60,"6074 Main St, City, ST 15229",2017-01-28
+CUST000031,Emily Miller,835-967-3532,emily.miller@example.com,4482238042,CD,22145.32,65,"3978 Main St, City, ST 31299",2019-08-25
+CUST000032,Robert Brown,473-363-2771,robert.brown@example.com,8982597239,Savings,20757.71,76,"6367 Main St, City, ST 15075",2021-01-31
+CUST000033,Emily Jones,433-428-1387,emily.jones@example.com,6704841644,Checking,48361.01,35,"3264 Main St, City, ST 62227",2019-11-11
+CUST000034,Robert Garcia,228-318-5279,robert.garcia@example.com,2140169349,Checking,30030.28,40,"3025 Main St, City, ST 86099",2024-02-04
+CUST000035,Emily Miller,820-723-2894,emily.miller@example.com,6111349421,Checking,35584.87,18,"6411 Main St, City, ST 85574",2021-10-02
+CUST000036,Sarah Garcia,641-271-6409,sarah.garcia@example.com,4642197907,Money Market,103888.89,60,"5243 Main St, City, ST 96951",2020-07-02
+CUST000037,Emily Miller,913-502-3085,emily.miller@example.com,7739255769,CD,278489.23,18,"3243 Main St, City, ST 65108",2019-05-01
+CUST000038,David Brown,640-793-6279,david.brown@example.com,5659161352,Money Market,23210.5,78,"7718 Main St, City, ST 67905",2024-05-06
+CUST000039,Sarah Jones,430-403-3414,sarah.jones@example.com,5607762160,CD,444207.09,54,"500 Main St, City, ST 16057",2018-02-07
+CUST000040,Robert Davis,609-449-3417,robert.davis@example.com,8638257497,Savings,18412.78,79,"190 Main St, City, ST 23970",2023-09-23
+CUST000041,Jessica Smith,770-455-2988,jessica.smith@example.com,8737025391,Money Market,190257.72,75,"7578 Main St, City, ST 27477",2020-11-19
+CUST000042,Robert Davis,362-961-8777,robert.davis@example.com,4228856718,Money Market,154333.67,51,"7473 Main St, City, ST 43972",2021-05-10
+CUST000043,Sarah Jones,650-279-5681,sarah.jones@example.com,6737421496,Checking,7349.52,32,"3941 Main St, City, ST 45614",2020-03-20
+CUST000044,Michael Brown,265-624-7678,michael.brown@example.com,7296096954,Checking,10738.3,44,"5521 Main St, City, ST 81121",2020-04-16
+CUST000045,John Miller,688-206-6763,john.miller@example.com,6242173772,Savings,28020.6,49,"4992 Main St, City, ST 61116",2016-03-31
+CUST000046,Robert Garcia,884-895-7624,robert.garcia@example.com,4949401194,Checking,45392.98,55,"2804 Main St, City, ST 71261",2022-04-02
+CUST000047,John Johnson,858-638-3223,john.johnson@example.com,5510938155,CD,170402.81,47,"7664 Main St, City, ST 33819",2019-08-03
+CUST000048,Emily Miller,484-970-7906,emily.miller@example.com,3019952485,Checking,49995.44,40,"4233 Main St, City, ST 20735",2018-06-09
+CUST000049,Jane Smith,972-231-5051,jane.smith@example.com,3668616333,Savings,13495.88,60,"3366 Main St, City, ST 12671",2017-03-16
+CUST000050,Sarah Davis,916-462-7043,sarah.davis@example.com,4518871744,Money Market,26079.26,19,"2849 Main St, City, ST 89415",2019-06-03
+CUST000051,Robert Miller,932-403-2245,robert.miller@example.com,2043030161,Money Market,170807.18,56,"9800 Main St, City, ST 92213",2024-12-15
+CUST000052,Jane Smith,555-745-8018,jane.smith@example.com,2465576748,CD,412942.15,24,"6171 Main St, City, ST 19038",2020-10-13
+CUST000053,Emily Davis,924-356-8135,emily.davis@example.com,7371573279,CD,414609.95,55,"2985 Main St, City, ST 78386",2018-12-07
+CUST000054,Emily Brown,288-485-8385,emily.brown@example.com,8164814926,Money Market,10596.5,72,"4095 Main St, City, ST 70910",2019-07-27
+CUST000055,Michael Davis,417-563-5232,michael.davis@example.com,9633533290,Savings,9475.68,64,"5676 Main St, City, ST 46655",2020-06-24
+CUST000056,Jessica Brown,907-687-9041,jessica.brown@example.com,5694628398,Savings,41035.71,33,"7442 Main St, City, ST 12260",2019-05-11
+CUST000057,Emily Davis,766-743-6632,emily.davis@example.com,6715705115,CD,142749.05,34,"7071 Main St, City, ST 82140",2018-07-05
+CUST000058,Jane Brown,523-322-9779,jane.brown@example.com,7374584386,Money Market,196199.57,71,"3133 Main St, City, ST 35105",2018-02-06
+CUST000059,David Brown,569-383-5952,david.brown@example.com,5838636972,Checking,48727.6,53,"331 Main St, City, ST 80010",2019-03-14
+CUST000060,Michael Davis,305-212-5658,michael.davis@example.com,7186766399,Savings,96584.27,34,"7790 Main St, City, ST 72746",2025-08-02
+CUST000061,Jessica Johnson,266-610-9056,jessica.johnson@example.com,1230249217,Savings,81303.07,78,"1313 Main St, City, ST 85631",2019-05-01
+CUST000062,Jane Brown,321-771-7818,jane.brown@example.com,7539399243,CD,455167.15,37,"9866 Main St, City, ST 91057",2025-07-27
+CUST000063,Robert Jones,782-835-1986,robert.jones@example.com,3686566602,Money Market,133783.49,28,"1725 Main St, City, ST 37235",2018-08-12
+CUST000064,Michael Johnson,360-202-7693,michael.johnson@example.com,7313226025,Checking,11958.07,63,"7481 Main St, City, ST 87832",2019-02-04
+CUST000065,Jessica Johnson,903-439-5334,jessica.johnson@example.com,6144594354,Checking,27455.84,59,"9763 Main St, City, ST 96662",2017-08-05
+CUST000066,David Williams,273-261-3718,david.williams@example.com,6534540349,Checking,23700.55,37,"5139 Main St, City, ST 87993",2023-10-09
+CUST000067,Robert Jones,712-752-9090,robert.jones@example.com,3568547910,CD,369921.62,56,"7272 Main St, City, ST 20543",2018-09-24
+CUST000068,John Johnson,434-890-1339,john.johnson@example.com,4248149900,CD,264292.28,46,"4515 Main St, City, ST 85529",2019-01-16
+CUST000069,Michael Miller,850-703-2494,michael.miller@example.com,7048809022,Money Market,135676.03,72,"7800 Main St, City, ST 55607",2017-09-22
+CUST000070,Emily Miller,910-707-5722,emily.miller@example.com,5452580287,Checking,16068.6,38,"6661 Main St, City, ST 82102",2017-03-22
+CUST000071,Robert Smith,873-755-8569,robert.smith@example.com,8543865915,CD,382395.36,31,"6870 Main St, City, ST 17104",2018-12-01
+CUST000072,Michael Jones,648-915-8941,michael.jones@example.com,5975196341,Checking,27836.44,23,"2089 Main St, City, ST 13783",2018-06-11
+CUST000073,Jane Davis,320-863-3522,jane.davis@example.com,6469318275,CD,490319.87,33,"8265 Main St, City, ST 48254",2021-01-16
+CUST000074,Michael Miller,395-813-9327,michael.miller@example.com,7077131430,Money Market,165007.15,36,"2336 Main St, City, ST 19150",2024-01-24
+CUST000075,David Davis,352-657-9824,david.davis@example.com,6915072151,Money Market,174572.33,80,"8035 Main St, City, ST 55236",2023-09-29
+CUST000076,Sarah Miller,439-994-7730,sarah.miller@example.com,8493451569,CD,199178.59,60,"815 Main St, City, ST 51704",2024-10-22
+CUST000077,Michael Davis,237-329-9229,michael.davis@example.com,4735334423,CD,58858.73,76,"9769 Main St, City, ST 53515",2021-01-17
+CUST000078,John Williams,619-870-3529,john.williams@example.com,6433231472,CD,328419.96,72,"1325 Main St, City, ST 71537",2019-08-10
+CUST000079,Robert Garcia,841-935-8994,robert.garcia@example.com,3651968205,Savings,63484.94,76,"8964 Main St, City, ST 14705",2019-02-23
+CUST000080,Sarah Johnson,644-300-2646,sarah.johnson@example.com,8275679594,Checking,2776.55,68,"7369 Main St, City, ST 31805",2016-07-20
+CUST000081,David Garcia,583-641-3385,david.garcia@example.com,1773338452,Savings,8817.87,73,"4100 Main St, City, ST 79621",2020-03-18
+CUST000082,Sarah Davis,797-346-4804,sarah.davis@example.com,6385791669,Money Market,135033.94,75,"7655 Main St, City, ST 93611",2024-12-11
+CUST000083,Jessica Jones,893-759-3588,jessica.jones@example.com,9354723429,Money Market,129593.05,45,"1310 Main St, City, ST 67898",2023-08-31
+CUST000084,David Davis,509-403-7302,david.davis@example.com,6313758032,Money Market,117088.33,62,"8016 Main St, City, ST 23979",2019-03-27
+CUST000085,John Miller,481-208-1803,john.miller@example.com,8739238825,Savings,64025.17,57,"8238 Main St, City, ST 47512",2018-09-25
+CUST000086,Michael Johnson,842-861-1645,michael.johnson@example.com,9733234156,Money Market,147810.15,23,"5161 Main St, City, ST 67779",2019-03-26
+CUST000087,Emily Miller,379-405-3165,emily.miller@example.com,9218363978,Savings,26440.04,70,"8937 Main St, City, ST 57953",2021-04-29
+CUST000088,David Garcia,317-679-2233,david.garcia@example.com,9503787171,Money Market,22609.06,43,"2406 Main St, City, ST 39571",2016-01-30
+CUST000089,David Johnson,665-577-5295,david.johnson@example.com,9333490239,Checking,33904.41,48,"9677 Main St, City, ST 59941",2016-03-15
+CUST000090,Emily Brown,863-264-8606,emily.brown@example.com,2753617371,Savings,5489.33,20,"5051 Main St, City, ST 95097",2019-05-03
+CUST000091,Jessica Johnson,299-440-9807,jessica.johnson@example.com,7243352390,CD,297796.77,64,"2322 Main St, City, ST 60940",2017-08-27
+CUST000092,Robert Johnson,701-830-7686,robert.johnson@example.com,8259700175,Savings,44894.93,78,"4683 Main St, City, ST 14288",2018-07-28
+CUST000093,Emily Johnson,902-576-9920,emily.johnson@example.com,7004964045,Savings,96852.48,78,"5976 Main St, City, ST 17936",2025-06-07
+CUST000094,Jessica Johnson,878-417-1349,jessica.johnson@example.com,3424843951,Checking,41575.98,53,"928 Main St, City, ST 53713",2018-03-31
+CUST000095,Sarah Brown,536-992-3417,sarah.brown@example.com,5226368665,Savings,54481.33,69,"9864 Main St, City, ST 10371",2017-11-17
+CUST000096,Jane Smith,334-215-6869,jane.smith@example.com,2390587865,Savings,27271.38,26,"3998 Main St, City, ST 87182",2024-03-29
+CUST000097,Robert Johnson,963-265-8802,robert.johnson@example.com,5763350700,Savings,94596.15,20,"7444 Main St, City, ST 57453",2024-01-29
+CUST000098,David Davis,858-231-1996,david.davis@example.com,5758659815,CD,46010.45,23,"7947 Main St, City, ST 62640",2019-07-15
+CUST000099,Michael Johnson,329-481-9984,michael.johnson@example.com,7573691558,CD,257720.03,45,"5427 Main St, City, ST 59925",2017-01-13
+CUST000100,Jane Brown,640-662-4743,jane.brown@example.com,8848705807,CD,213834.93,24,"6879 Main St, City, ST 54424",2019-06-06
+CUST000101,Robert Garcia,881-461-7132,robert.garcia@example.com,1288335378,Checking,5114.89,24,"2600 Main St, City, ST 72163",2024-04-09
+CUST000102,Emily Williams,769-261-6400,emily.williams@example.com,8517413631,Checking,48435.73,56,"2102 Main St, City, ST 63845",2019-06-05
+CUST000103,Emily Johnson,791-719-4485,emily.johnson@example.com,3070987704,Checking,17830.64,53,"2635 Main St, City, ST 96079",2020-01-17
+CUST000104,Jane Jones,787-431-8030,jane.jones@example.com,9702693937,Money Market,10645.87,35,"9290 Main St, City, ST 91490",2023-10-21
+CUST000105,David Garcia,559-206-3972,david.garcia@example.com,8118240999,Checking,7522.8,58,"2447 Main St, City, ST 84228",2016-04-07
+CUST000106,Jane Brown,585-629-8432,jane.brown@example.com,6884333221,Money Market,156482.95,54,"5685 Main St, City, ST 30631",2022-08-11
+CUST000107,Jane Smith,359-361-1815,jane.smith@example.com,7116096874,CD,212950.03,31,"1436 Main St, City, ST 45665",2024-05-22
+CUST000108,Jane Garcia,640-313-5640,jane.garcia@example.com,2324651201,Savings,40131.08,56,"9817 Main St, City, ST 73783",2016-07-15
+CUST000109,John Brown,508-416-3248,john.brown@example.com,2409274786,Checking,25120.57,45,"4286 Main St, City, ST 47938",2017-11-22
+CUST000110,Michael Miller,745-920-4770,michael.miller@example.com,8757570742,Checking,20155.02,65,"8296 Main St, City, ST 83233",2016-05-25
+CUST000111,Robert Smith,670-279-6129,robert.smith@example.com,7757700186,CD,151862.45,43,"9533 Main St, City, ST 66267",2016-02-27
+CUST000112,Emily Williams,832-671-6928,emily.williams@example.com,4627032705,Savings,44131.98,43,"1543 Main St, City, ST 67240",2021-10-19
+CUST000113,Jane Miller,517-963-6562,jane.miller@example.com,4346285771,Checking,25768.92,25,"3730 Main St, City, ST 53655",2021-11-15
+CUST000114,Sarah Garcia,559-944-3419,sarah.garcia@example.com,5923940434,Savings,18176.4,27,"3971 Main St, City, ST 23474",2024-06-12
+CUST000115,Jane Williams,991-843-9095,jane.williams@example.com,7977267911,Money Market,34436.69,22,"7701 Main St, City, ST 83889",2021-03-07
+CUST000116,Jessica Jones,481-805-1920,jessica.jones@example.com,5613613759,CD,231437.79,21,"5866 Main St, City, ST 76497",2020-01-22
+CUST000117,David Johnson,860-292-9307,david.johnson@example.com,5471158508,Savings,32831.15,48,"6399 Main St, City, ST 70648",2021-07-18
+CUST000118,Michael Smith,661-305-6626,michael.smith@example.com,3775094726,Checking,12763.31,46,"1481 Main St, City, ST 76132",2020-11-06
+CUST000119,Michael Garcia,581-489-7347,michael.garcia@example.com,2437308013,Money Market,23428.66,61,"6797 Main St, City, ST 54350",2020-04-04
+CUST000120,David Jones,941-872-3463,david.jones@example.com,6797436140,CD,73186.31,63,"5561 Main St, City, ST 20682",2016-11-15
+CUST000121,David Miller,858-536-3093,david.miller@example.com,2554039848,Money Market,65228.88,78,"8724 Main St, City, ST 22249",2018-04-29
+CUST000122,Emily Davis,396-431-3253,emily.davis@example.com,4384950377,Checking,33265.5,74,"2638 Main St, City, ST 20114",2024-07-07
+CUST000123,Michael Miller,357-366-3962,michael.miller@example.com,5482624860,Money Market,136890.77,33,"2812 Main St, City, ST 67366",2020-11-26
+CUST000124,David Davis,439-746-4918,david.davis@example.com,6128260438,CD,236223.19,36,"5170 Main St, City, ST 71474",2024-08-25
+CUST000125,Robert Miller,365-404-3267,robert.miller@example.com,8048810275,Money Market,113135.45,24,"4196 Main St, City, ST 16839",2023-11-25
+CUST000126,Jane Jones,285-981-3626,jane.jones@example.com,2878930355,Savings,81853.62,74,"4569 Main St, City, ST 68893",2019-11-04
+CUST000127,John Miller,254-605-9224,john.miller@example.com,5645459980,Savings,3790.57,77,"6226 Main St, City, ST 40903",2017-01-12
+CUST000128,Emily Williams,340-239-5700,emily.williams@example.com,7309779967,Checking,45339.95,19,"7840 Main St, City, ST 28191",2018-10-17
+CUST000129,Sarah Williams,761-944-9647,sarah.williams@example.com,8628603366,Savings,30813.97,21,"7034 Main St, City, ST 24573",2018-08-06
+CUST000130,Robert Davis,264-313-9189,robert.davis@example.com,9660523876,Savings,72135.89,36,"9876 Main St, City, ST 80261",2020-09-26
+CUST000131,John Garcia,446-784-7825,john.garcia@example.com,3869961166,Money Market,18197.47,51,"3168 Main St, City, ST 97080",2022-01-09
+CUST000132,John Miller,681-244-7338,john.miller@example.com,4209700340,Money Market,158761.4,40,"6216 Main St, City, ST 43246",2018-08-17
+CUST000133,Jane Garcia,336-245-6772,jane.garcia@example.com,8281641403,Savings,81338.27,22,"9045 Main St, City, ST 54374",2023-12-14
+CUST000134,Jessica Smith,500-406-1717,jessica.smith@example.com,7328203808,Checking,37787.9,30,"3368 Main St, City, ST 15492",2019-02-17
+CUST000135,Emily Smith,871-539-5476,emily.smith@example.com,9403012103,Money Market,194876.1,49,"2139 Main St, City, ST 58237",2023-09-07
+CUST000136,Jessica Garcia,731-473-2353,jessica.garcia@example.com,6556684476,Checking,4463.41,60,"7055 Main St, City, ST 20345",2019-03-28
+CUST000137,David Davis,817-934-7981,david.davis@example.com,6804850108,Checking,36477.31,76,"2830 Main St, City, ST 68183",2019-11-17
+CUST000138,Robert Jones,854-258-2229,robert.jones@example.com,1133747952,CD,27051.49,22,"6755 Main St, City, ST 57619",2018-07-27
+CUST000139,Emily Garcia,592-780-1530,emily.garcia@example.com,6888247736,CD,383911.39,54,"2613 Main St, City, ST 99006",2017-06-19
+CUST000140,Emily Miller,521-865-5566,emily.miller@example.com,9701231535,Savings,50405.35,42,"4189 Main St, City, ST 24869",2022-03-22
+CUST000141,Jane Jones,993-466-8311,jane.jones@example.com,3109688769,Checking,7218.56,22,"3615 Main St, City, ST 90199",2020-12-28
+CUST000142,Michael Davis,289-898-6236,michael.davis@example.com,1963110410,Savings,79414.5,33,"5792 Main St, City, ST 18511",2024-10-14
+CUST000143,Jessica Smith,569-767-7044,jessica.smith@example.com,4797809576,Checking,15809.89,63,"7757 Main St, City, ST 82305",2023-12-26
+CUST000144,Jessica Miller,987-619-2208,jessica.miller@example.com,3758823240,CD,238258.27,51,"2153 Main St, City, ST 51553",2019-10-15
+CUST000145,Michael Williams,986-332-8088,michael.williams@example.com,4570796341,Savings,31108.33,28,"8338 Main St, City, ST 17263",2019-07-17
+CUST000146,Sarah Garcia,731-490-2292,sarah.garcia@example.com,7660813178,Savings,62877.21,57,"4205 Main St, City, ST 35729",2021-11-27
+CUST000147,Jane Williams,806-794-3526,jane.williams@example.com,4709911999,Checking,2750.36,59,"2904 Main St, City, ST 96341",2024-07-27
+CUST000148,David Brown,985-785-7825,david.brown@example.com,7638204740,Money Market,99174.24,69,"596 Main St, City, ST 75278",2024-12-22
+CUST000149,Robert Jones,664-274-1981,robert.jones@example.com,7080049102,CD,109971.28,56,"2689 Main St, City, ST 67619",2017-07-14
+CUST000150,Emily Garcia,951-553-7532,emily.garcia@example.com,5751023835,Savings,47180.78,35,"2242 Main St, City, ST 58567",2020-12-18
+CUST000151,Sarah Williams,299-251-5754,sarah.williams@example.com,2795875043,Savings,81534.31,77,"6393 Main St, City, ST 90658",2022-05-27
+CUST000152,Emily Brown,981-363-9163,emily.brown@example.com,6620138568,Checking,4957.43,43,"8533 Main St, City, ST 71186",2021-08-04
+CUST000153,Jessica Brown,420-797-6781,jessica.brown@example.com,6503383556,CD,150016.71,18,"897 Main St, City, ST 16624",2025-06-04
+CUST000154,Jane Miller,337-470-6992,jane.miller@example.com,5489281916,Checking,28728.94,30,"6706 Main St, City, ST 57964",2019-12-27
+CUST000155,David Johnson,595-716-8378,david.johnson@example.com,3624410325,Savings,97533.2,43,"9108 Main St, City, ST 46663",2020-02-09
+CUST000156,Emily Garcia,973-347-4261,emily.garcia@example.com,1172893522,Checking,7283.3,39,"9970 Main St, City, ST 76731",2024-12-09
+CUST000157,Jessica Davis,352-820-9446,jessica.davis@example.com,2368076065,CD,495401.71,65,"2390 Main St, City, ST 52987",2025-05-16
+CUST000158,David Garcia,719-721-9721,david.garcia@example.com,6582557981,Checking,18733.71,61,"8125 Main St, City, ST 83783",2017-02-24
+CUST000159,Robert Jones,942-904-1436,robert.jones@example.com,9810503338,CD,93550.91,58,"9879 Main St, City, ST 72205",2024-01-04
+CUST000160,Robert Williams,897-448-1517,robert.williams@example.com,1819412471,CD,163709.32,27,"9480 Main St, City, ST 24404",2020-07-21
+CUST000161,Sarah Miller,713-993-8726,sarah.miller@example.com,3227727430,Money Market,199633.96,48,"1120 Main St, City, ST 28098",2021-10-25
+CUST000162,Robert Garcia,377-670-9734,robert.garcia@example.com,8272725281,CD,104209.44,33,"5708 Main St, City, ST 81601",2019-01-19
+CUST000163,David Brown,504-989-5735,david.brown@example.com,6656646925,Money Market,114295.08,77,"3496 Main St, City, ST 74094",2024-11-03
+CUST000164,David Jones,324-787-9899,david.jones@example.com,8809871735,Savings,29754.81,36,"6320 Main St, City, ST 61712",2023-12-07
+CUST000165,Jane Garcia,652-871-5201,jane.garcia@example.com,7608141858,Money Market,31768.23,57,"7949 Main St, City, ST 38047",2024-03-25
+CUST000166,Sarah Brown,251-885-9700,sarah.brown@example.com,2000025413,Checking,20958.42,63,"3797 Main St, City, ST 93616",2021-03-21
+CUST000167,Jane Williams,205-763-3587,jane.williams@example.com,9067664957,CD,328763.96,66,"6766 Main St, City, ST 95575",2019-02-22
+CUST000168,Emily Jones,861-260-2465,emily.jones@example.com,5022964382,Savings,42370.61,71,"9506 Main St, City, ST 40437",2017-11-23
+CUST000169,John Miller,707-390-5742,john.miller@example.com,3588933132,Money Market,60489.52,59,"713 Main St, City, ST 11214",2022-01-06
+CUST000170,Jessica Williams,716-679-5470,jessica.williams@example.com,2420277403,CD,327659.82,63,"3259 Main St, City, ST 24764",2018-01-04
+CUST000171,John Garcia,502-781-4164,john.garcia@example.com,9147736635,CD,262487.52,23,"2975 Main St, City, ST 90079",2020-06-01
+CUST000172,Jane Williams,343-688-6301,jane.williams@example.com,6415031531,Savings,45226.82,35,"4164 Main St, City, ST 10895",2019-08-15
+CUST000173,David Smith,467-869-6890,david.smith@example.com,3868119543,CD,160335.11,43,"3971 Main St, City, ST 18142",2023-08-14
+CUST000174,David Johnson,854-502-7021,david.johnson@example.com,5111832212,CD,85060.93,65,"3718 Main St, City, ST 38721",2022-09-19
+CUST000175,Emily Miller,918-762-8714,emily.miller@example.com,4545940090,Savings,68353.85,56,"8906 Main St, City, ST 97044",2025-09-18
+CUST000176,Jane Davis,740-920-6927,jane.davis@example.com,1481933114,Savings,57697.47,27,"1379 Main St, City, ST 83946",2017-10-07
+CUST000177,Emily Davis,319-896-4365,emily.davis@example.com,7487012742,Checking,22944.9,50,"9654 Main St, City, ST 74071",2020-07-31
+CUST000178,Jessica Smith,772-673-6049,jessica.smith@example.com,9602885936,Savings,58252.82,20,"456 Main St, City, ST 61897",2020-09-03
+CUST000179,Emily Johnson,754-261-2130,emily.johnson@example.com,6528012497,Savings,77128.23,67,"7834 Main St, City, ST 14159",2023-02-12
+CUST000180,Robert Garcia,591-659-7184,robert.garcia@example.com,3316277000,Money Market,28133.47,52,"6254 Main St, City, ST 20518",2020-04-30
+CUST000181,Michael Brown,203-974-1372,michael.brown@example.com,7633342225,CD,413446.61,33,"4988 Main St, City, ST 70686",2021-02-01
+CUST000182,Emily Williams,482-393-2848,emily.williams@example.com,1067198189,Savings,7661.8,56,"627 Main St, City, ST 96533",2016-04-19
+CUST000183,Jessica Smith,450-958-1724,jessica.smith@example.com,1242425303,Money Market,50661.5,76,"6690 Main St, City, ST 67535",2024-02-16
+CUST000184,Emily Garcia,442-509-3347,emily.garcia@example.com,7071194857,Money Market,16886.74,78,"8640 Main St, City, ST 38972",2022-07-23
+CUST000185,Michael Miller,769-707-1768,michael.miller@example.com,8178361487,Money Market,140780.14,44,"5742 Main St, City, ST 94320",2017-08-06
+CUST000186,David Miller,388-972-9813,david.miller@example.com,4647891535,Money Market,172220.54,27,"7858 Main St, City, ST 41584",2024-12-16
+CUST000187,Jessica Smith,775-622-7824,jessica.smith@example.com,5870891270,Savings,26244.57,39,"9230 Main St, City, ST 79467",2023-03-05
+CUST000188,Jane Davis,579-294-9775,jane.davis@example.com,6448001026,Checking,43744.21,30,"3220 Main St, City, ST 16755",2024-12-11
+CUST000189,Sarah Davis,413-540-5967,sarah.davis@example.com,5025070544,Checking,37470.52,66,"351 Main St, City, ST 37762",2021-04-17
+CUST000190,Sarah Brown,606-445-6269,sarah.brown@example.com,8081204252,Money Market,56004.52,50,"4737 Main St, City, ST 59894",2025-10-27
+CUST000191,Jessica Davis,300-939-8692,jessica.davis@example.com,6887132821,CD,32400.57,73,"5346 Main St, City, ST 36624",2018-05-28
+CUST000192,Michael Smith,467-766-7841,michael.smith@example.com,6137604603,Savings,38604.14,71,"4936 Main St, City, ST 29976",2018-09-05
+CUST000193,Jessica Garcia,463-981-9005,jessica.garcia@example.com,8709361138,Savings,14855.89,52,"8137 Main St, City, ST 70401",2021-05-26
+CUST000194,Michael Smith,736-234-2217,michael.smith@example.com,2771211118,Savings,7728.83,27,"894 Main St, City, ST 10836",2016-01-10
+CUST000195,Sarah Davis,582-261-8916,sarah.davis@example.com,9618334441,CD,15806.97,51,"8093 Main St, City, ST 12061",2024-01-09
+CUST000196,David Jones,217-714-8054,david.jones@example.com,4942989764,Savings,24855.91,57,"3037 Main St, City, ST 24026",2021-10-29
+CUST000197,David Garcia,473-606-2294,david.garcia@example.com,3994607170,Money Market,138388.12,72,"6212 Main St, City, ST 63218",2016-10-29
+CUST000198,John Johnson,615-588-7179,john.johnson@example.com,9830946410,Checking,35290.83,23,"9155 Main St, City, ST 72390",2021-07-12
+CUST000199,Robert Garcia,779-297-9653,robert.garcia@example.com,7337225482,Checking,46245.88,61,"797 Main St, City, ST 40115",2019-01-25
+CUST000200,John Williams,522-216-4394,john.williams@example.com,5625411308,Savings,56831.86,54,"9717 Main St, City, ST 28899",2025-04-13
