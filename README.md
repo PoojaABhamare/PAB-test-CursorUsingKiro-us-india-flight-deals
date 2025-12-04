@@ -2,6 +2,8 @@
 
 This repository contains two end-to-end data analytics projects built using **Cursor IDE** and **Kiro CLI agents**. Both projects demonstrate complete ETL pipelines with interactive Streamlit dashboards for data visualization and analysis.
 
+> **Note**: The current implementation in `src/` was built using **Cursor** as the main AI assistant.
+
 ---
 
 ## 📋 Table of Contents
@@ -12,6 +14,60 @@ This repository contains two end-to-end data analytics projects built using **Cu
 - [Installation & Setup](#installation--setup)
 - [Running the Projects](#running-the-projects)
 - [Development Notes](#development-notes)
+
+---
+
+## AI Tool Versions in This Repo
+
+### Cursor Version
+
+Located in: `cursor_flight_deals/`  
+Built using: Cursor + Kiro
+
+### Kilocode Version
+
+Located in: `kilocode_flight_deals/`  
+Built using: Kilocode (fresh project)
+
+---
+
+## Cursor vs Kilocode – Visual Comparison
+
+This repo contains two implementations of the US–India flight deals dashboard:
+
+- `cursor_flight_deals/` – original version built using **Cursor**  
+- `kilocode_flight_deals/` – new version built using **Kilocode**  
+
+### Dashboards side by side
+
+<table>
+  <tr>
+    <th>Cursor version (`cursor_flight_deals/`)</th>
+    <th>Kilocode version (`kilocode_flight_deals/`)</th>
+  </tr>
+  <tr>
+    <td>
+      <img src="images/cursor_flight_deals.png" alt="Cursor Flight Deals Dashboard" width="430">
+    </td>
+    <td>
+      <img src="images/kilocode_flight_deals.png" alt="Kilocode Flight Deals Dashboard" width="430">
+    </td>
+  </tr>
+</table>
+
+### How to run each version
+
+**Cursor implementation**
+
+```bash
+streamlit run cursor_flight_deals/dashboard/app.py
+```
+
+**Kilocode implementation**
+
+```bash
+streamlit run kilocode_flight_deals/app.py
+```
 
 ---
 
@@ -486,4 +542,4 @@ This project is for demonstration and educational purposes only.
 
 ---
 
-**Built with ❤️ using Cursor IDE, Kiro CLI, and Streamlit**
+Built with ❤️ using **Cursor** (primary), **Kiro** (helper), and **Streamlit**.
